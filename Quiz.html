@@ -44,12 +44,17 @@
       </span>
     </nav>
         </header>
-      <div id="popup-login" class="popup recuadro-caja" style="display: none;">
+<div id="popup-login" class="popup recuadro-caja" style="display: none;">
       <h3 style="color:#d00515; font-family:'Playfair Display', serif; margin-top: 0;">Iniciar Sesión</h3>
       <p style="font-family:'Inter', serif; margin-bottom: 5px;">Tu Email:</p>
       <input type="email" id="login-email" placeholder="lady@bird.com" style="margin-bottom: 12px; padding: 8px; width: 100%; box-sizing: border-box; border-radius: 5px; border: 1px solid #ccc;">
       <p style="font-family:'Inter', serif; margin-bottom: 5px;">Contraseña:</p>
-      <input type="password" id="login-password" placeholder="••••••••" style="margin-bottom: 15px; padding: 8px; width: 100%; box-sizing: border-box; border-radius: 5px; border: 1px solid #ccc;">
+      <div class="campo-password">
+        <input type="password" id="login-password" placeholder="••••••••" style="padding: 8px; width: 100%; box-sizing: border-box; border-radius: 5px; border: 1px solid #ccc;">
+        <button type="button" class="btn-ojo" onclick="togglePassword('login-password', this)" aria-label="Mostrar contraseña">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+        </button>
+      </div>
       <button onclick="procesarLogin()" class="boton-cerrar">Ingresar</button>
       <button onclick="cerrarPopups()" class="boton-cerrar" style="background-color: #333;">Cancelar</button>
       <p style="margin-top: 15px; font-family:'Inter', serif; font-size: 14px;">
@@ -64,7 +69,12 @@
       <p style="font-family:'Inter', serif; margin-bottom: 5px;">Tu Email:</p>
       <input type="email" id="registro-email" placeholder="lady@bird.com" style="margin-bottom: 12px; padding: 8px; width: 100%; box-sizing: border-box; border-radius: 5px; border: 1px solid #ccc;">
       <p style="font-family:'Inter', serif; margin-bottom: 5px;">Contraseña:</p>
-      <input type="password" id="registro-password" placeholder="••••••••" style="margin-bottom: 15px; padding: 8px; width: 100%; box-sizing: border-box; border-radius: 5px; border: 1px solid #ccc;">
+      <div class="campo-password">
+        <input type="password" id="registro-password" placeholder="••••••••" style="padding: 8px; width: 100%; box-sizing: border-box; border-radius: 5px; border: 1px solid #ccc;">
+        <button type="button" class="btn-ojo" onclick="togglePassword('registro-password', this)" aria-label="Mostrar contraseña">
+          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+        </button>
+      </div>
       <button onclick="procesarRegistro()" class="boton-cerrar">Crear cuenta</button>
       <button onclick="cerrarPopups()" class="boton-cerrar" style="background-color: #333;">Cancelar</button>
     </div>
