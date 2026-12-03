@@ -381,64 +381,98 @@ section {
     border: none;
 }
 
+.subtitulo-quiz {
+    color: #d00515;
+    font-family: 'Playfair Display', serif;
+    font-weight: bold;
+    text-align: center;
+    font-size: 1.8rem;
+    margin-top: 10px;
+    margin-bottom: 35px;
+}
+
 .caja-pregunta {
     width: 100%;
-    margin-bottom: 25px;
-    padding-bottom: 15px;
-    border-bottom: 1px solid #ccc;
+    max-width: 800px;
+    margin: 0 auto 25px auto;
+    padding: 24px;
+    background-color: #F7C6CB;
+    border-radius: 10px;
+}
+
+.caja-pregunta p,
+.caja-pregunta h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: bold;
+    font-size: 1.15rem;
+    color: #000000;
+    margin-top: 0;
+    margin-bottom: 14px;
 }
 
 .caja-pregunta button {
     width: 100%;
     text-align: left;
-    padding: 10px;
-    margin-top: 5px;
-    margin-bottom: 5px;
-    background-color: #f1f1f1;
-    border: 1px solid #ccc;
-    border-radius: 5px;
+    padding: 12px 16px;
+    margin-top: 6px;
+    margin-bottom: 6px;
+    background-color: #ffefef;
+    border: none;
+    border-radius: 6px;
+    font-family: 'Inter', serif;
+    font-size: 0.95rem;
+    color: #000000;
     cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
 }
+
 
 .caja-pregunta button:hover {
     background-color: #D00515;
     color: white;
+    border-color: #D00515;
 }
 
 .caja-boton-final {
-    margin-top: 20px;
+    max-width: 800px;
+    margin: 25px auto 0 auto;
+    text-align: center;
 }
 
 .boton-calcular {
     background-color: #D00515;
     color: white;
-    padding: 15px 30px;
-    font-size: 18px;
+    padding: 15px 35px;
+    font-family: 'Inter', serif;
+    font-size: 1rem;
     border: none;
-    border-radius: 5px;
+    border-radius: 6px;
     font-weight: bold;
     cursor: pointer;
+    transition: background-color 0.2s ease;
 }
 
 .boton-calcular:hover {
-    background-color: #b33939;
+    background-color: #a00410;
 }
 
 #resultado-quiz {
-    margin-top: 30px;
-    padding: 20px;
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 25px;
     background-color: #ffefef;
-    border: 2px solid #d94848;
+    border: 2px solid #d00515;
     border-radius: 10px;
     text-align: center;
-    max-width: 1500px;
 }
 
 #nombre-personaje {
-    color: #d94848;
-    font-size: 50px;
+    color: #d00515;
+    font-family: "Amador", cursive;
+    font-weight: normal;
+    font-size: 3.5rem;
+    margin: 10px 0;
 }
-
 .contenedor-tienda {
     display: flex;
     flex-wrap: wrap;
@@ -476,18 +510,24 @@ section {
 .cuadrado-producto h3 {
     color: #d00515;
     font-family: 'Playfair Display', serif;
-    font-size: 20px;
-    margin-top: 10px;
+    font-size: 22px;
+    margin-top: 5px;
+    margin-bottom: 6px;
 }
 
 .cuadrado-producto p {
-    margin: 10px 0;
+    font-size: 14.5px;
+    line-height: 1.4;
+    margin-top: 0;
+    margin-bottom: 24px;
     font-family: "Inter", serif;
 }
 
 .cuadrado-producto .precio {
     font-size: 18px;
-    color: #333;
+    color: #000000;
+    margin-top: auto;
+    margin-bottom: 12px;
 }
 
 .cuadrado-producto button {
@@ -502,7 +542,6 @@ section {
     cursor: pointer;
     box-sizing: border-box;
     font-family: "Inter", serif;
-    margin-top: auto;
 }
 
 .cuadrado-producto button:hover {
@@ -648,7 +687,7 @@ section {
     font-family: "Inter", serif;
 }
 
-.tarjeta-dorso p {
+.tarjeta-premio .tarjeta-dorso p {
     font-size: 0.95rem;
     line-height: 1.5;
     margin: 0;
