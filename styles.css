@@ -979,8 +979,12 @@ input[type="radio"][name="premios"] {
         font-size: 1.7rem;
     }
 
-    .contenedor-iframe iframe {
+    .contenedor-iframe {
         height: 320px;
+    }
+    
+    .contenedor-iframe iframe {
+        height: 390px;
     }
 
     .seccion-premios {
