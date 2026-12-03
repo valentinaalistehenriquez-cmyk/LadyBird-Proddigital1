@@ -143,10 +143,37 @@ section {
 }
 
 .seccion-cita {
+    position: relative;
     max-width: 600px;
+    min-height: 190px;
     margin: 40px auto;
     text-align: center;
     padding: 0 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cita-critica {
+    position: absolute;
+    width: 100%;
+    padding: 0 20px;
+    opacity: 0;
+    animation: rotarCitas 25s infinite;
+}
+
+.cita-critica:nth-child(1) { animation-delay: 0s; }
+.cita-critica:nth-child(2) { animation-delay: 5s; }
+.cita-critica:nth-child(3) { animation-delay: 10s; }
+.cita-critica:nth-child(4) { animation-delay: 15s; }
+.cita-critica:nth-child(5) { animation-delay: 20s; }
+
+@keyframes rotarCitas {
+    0%   { opacity: 0; }
+    4%   { opacity: 1; }
+    16%  { opacity: 1; }
+    20%  { opacity: 0; }
+    100% { opacity: 0; }
 }
 
 .cita-critica .texto-cita {
