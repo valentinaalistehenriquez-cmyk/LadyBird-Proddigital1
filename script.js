@@ -14,6 +14,17 @@ function cerrarPopups() {
     document.getElementById('popup-registro').style.display = 'none';
 }
 
+function verContrasena(idInput, boton) {
+    const input = document.getElementById(idInput);
+    if (input.type === "password") {
+        input.type = "text";
+        boton.innerText = "Ocultar";
+    } else {
+        input.type = "password";
+        boton.innerText = "Ver";
+    }
+}
+
 function procesarRegistro() {
     const nombre = document.getElementById('registro-nombre').value;
     const email = document.getElementById('registro-email').value;
